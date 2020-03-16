@@ -27,4 +27,4 @@ You may ask why the heck was it hard forked by the original author! Here is the 
 So, finally we went back to normal in go-git. 
 ​
 
-Thanks to all our contributors and users that make us proud of what we starred in early 2015. anks to all our contributors and users that make us proud of what we started in early 2015.
+Thanks to all our contributors and users that make us proud of what we starred in early 2015.
