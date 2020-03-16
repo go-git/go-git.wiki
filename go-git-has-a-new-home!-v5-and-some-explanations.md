@@ -1,4 +1,4 @@
-`go-git` has been hard-forked into a new organization called `go-git` and also we adopted `go modules`. 
+_**go-git**_ has been hard-forked into a new organization called `go-git` and also we adopted `go modules`. 
 
 The new import path is:
 ​
