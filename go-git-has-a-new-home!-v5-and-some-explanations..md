@@ -8,13 +8,13 @@ So, please replace the old import path with the new one, it's completely safe!
 
 And you may ask what the heck was hard forked by the original author! Here is the answer:
 
-- In early 2015 I (@mcuadros) starred go-git as a part of a proof of concept for a new company this company was [source{d}](https://www.crunchbase.com/organization/source-d-2), since then a lot of men ours from employees of source{d}, paid and personal hours were invested on creating go-git. 
+- _Early 2015_ I (@mcuadros) starred go-git as a part of a proof of concept for a new company this company was [source{d}](https://www.crunchbase.com/organization/source-d-2), since then a lot of men ours from employees of source{d}, paid and personal hours were invested on creating go-git. 
 
   Also, during almost the during five years, more than one hundred community contributors have contributed with new functionality, bug fixing, documentation, etc.
 
-- But in Nov 2019, source{d} entered in a technical bankrupt all the employees were fired, and the ownership of the intellectual property and other assets it's now owned by the investors.  Almost the same day this happened, some of us asked to move go-git to a new organization, to avoid a hard-fork, lose all the issues, and force all our users to change their code.
+- _Nov 2019_, source{d} entered in a technical bankrupt all the employees were fired, and the ownership of the intellectual property and other assets it's now owned by the investors.  Almost the same day this happened, some of us asked to move go-git to a new organization, to avoid a hard-fork, lose all the issues, and force all our users to change their code.
 
-- In March 2020, after four months of radio silence, some people: @jfontan, @erizocosmico, @smola, and @mcuadros, has decided to do the hard fork in an independent organization to avoid future problems. 
+- _March 2020_, after four months of radio silence, some people: @jfontan, @erizocosmico, @smola, and @mcuadros, has decided to do the hard fork in an independent organization to avoid future problems. 
 
 So finally we recovered the normality in go-git. 
 
